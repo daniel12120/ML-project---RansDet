@@ -1,0 +1,8 @@
+{"seed": 42,
+ "paths": {"features_csv": "features/output/features_v6_all.csv", "features_base_csv": "features/output/features.csv",
+  "model_file": "ml/models/ransdet_model.joblib", "models_dir": "results/model", "reports_dir": "results",
+  "data_dir": "Data", "original_files_dir": "Data/Original Files", "external_dir": "external",
+  "logs_dir": "logs", "monitor_data_dir": "monitor_data", "recovery_dir": "recovery", "version_store_dir": "version_store/original_versions"},
+ "split": {"holdout_n_splits": 5, "cv_n_splits": 5, "cv_repeats": 3, "stratify_by": "file_type", "group_column": "group_id"},
+ "model": {"n_estimators": 300, "min_samples_leaf": 1, "n_jobs": -1},
+ "threshold": {"value": 0.14}}
