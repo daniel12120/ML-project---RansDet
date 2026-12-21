@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+*.joblib
+results/model/
+external/
+Data/
+monitor_data/
+version_store/
+recovery/
+logs/
+backups.db
+.env
+*.zip
