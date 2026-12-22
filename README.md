@@ -162,13 +162,3 @@ account; the default bucket name in the code belongs to the authors and will not
 - Very large files can fail with `MemoryError` on a PC with little free memory.
 - PDFs are only judged when `pikepdf` and `pypdf` are installed (otherwise `UNKNOWN`).
 
-## AI use
-
-Tool: Claude (Anthropic), used for parts of the Python code:
-
-| File | Purpose |
-|---|---|
-| `src/ml/evaluate_holdout.py` | Written with Claude: reproduces Table 1 and Figures 1-2 (model vs entropy baseline on the holdout). |
-| `src/ml/train_model.py` (earlier version) | Claude changed where outputs are written (results/ instead of the deployed model) and added the printout at threshold 0.14. |
-| Figure and table scripts for the report and slides (holdout, NapierOne, ablation, threshold table) | Written with Claude; outputs checked against the project's own results files. |
-| Comparison of the refactored `src/` with the original project | Claude ran both versions and checked that features, simulator output, predictions, split, training and threshold give the same numbers. |
